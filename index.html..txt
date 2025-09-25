@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ООО «Экологистик» — Прием и утилизация грунта 5 класса опасности</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      background: #f7f9f5;
+      color: #2b2b2b;
+    }
+    h1 {
+      color: #2a7a2a;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    p {
+      margin-bottom: 20px;
+      font-size: 1.1em;
+    }
+    .highlight {
+      font-weight: bold;
+      color: #317a31;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 30px;
+    }
+    ul li {
+      margin-bottom: 10px;
+      padding-left: 30px;
+      position: relative;
+      font-size: 1.1em;
+    }
+    ul li::before {
+      content: "✅";
+      position: absolute;
+      left: 0;
+    }
+    .contacts {
+      background-color: #eaf3ea;
+      border-radius: 8px;
+      padding: 15px 20px;
+      font-size: 1.1em;
+      margin-bottom: 40px;
+    }
+    .contacts p {
+      margin: 5px 0;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: #666;
+      border-top: 1px solid #ccc;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>ООО «Экологистик»</h1>
+
+  <p>🌿 Представьте себе, как Ваш проект становится <span class="highlight">легче и безопаснее</span> — без лишних забот о грунте.</p>
+
+  <p>Вы уже знаете, что <span class="highlight">экологическая ответственность</span> — это не только требование, но и Ваше <strong>конкурентное преимущество</strong>.</p>
+
+  <p>Когда Вы выбираете нас, вы чувствуете уверенность в том, что Ваш грунт утилизируется <strong>быстро</strong>, <strong>по самым выгодным ценам</strong>, надежно и по высоким стандартам.</p>
+
+  <p>Позвольте нам помочь Вам сделать следующий шаг — безопасно, экологично и выгодно.</p>
+
+  <p>Мы предлагаем профессиональные услуги по <strong>приему, переработке и безопасной утилизации грунта 5 класса опасности</strong>!</p>
+
+  <ul>
+    <li>Быстрые сроки выполнения</li>
+    <li>Конкурентные цены</li>
+    <li>Соблюдение экологических стандартов</li>
+    <li>Современное оборудование и опытная команда</li>
+  </ul>
+
+  <div class="contacts">
+    <p>📞 <strong>Телефоны для связи:</strong></p>
+    <p>8 (919) 997-90-92</p>
+    <p>8 (925) 127-97-10</p>
+    <p>🌐 Email: <a href="mailto:ossig77@yandex.ru">ossig77@yandex.ru</a></p>
+  </div>
+
+  <p>Пусть Ваш бизнес растет вместе с нами — <strong>легко и уверенно!</strong></p>
+
+  <footer>
+    <p>© ООО «Экологистик», 2024</p>
+  </footer>
+</body>
+</html>
